@@ -1,10 +1,10 @@
 @font-face {
     font-family: "sans";
-    src: url("spongeboyTT1.ttf");
+    src: url("Some Time Later.otf");
 }
 @font-face {
     font-family: "sansbd";
-    src: url("spongeboyTT1.ttf");
+    src: url("Some Time Later.otf");
 }
 #logo {
     background-image: url("brycespixlogosb.png");
@@ -20,7 +20,6 @@ body {
 	font-family: "sans";
 	color: #ffff00;
 	text-shadow: 1px 1px 3px black;
-	font-size: 13px;
 }
 table {
 	border-color: black;
